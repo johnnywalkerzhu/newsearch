@@ -1,85 +1,82 @@
-# Life Story Archive
+# AI Marketing News Monitor
 
-A private MVP app for collecting life fragments and turning them into readable, versioned story pages.
+A local Next.js app for monitoring recent AI, advertising, marketing, and media news by configurable keyword combinations.
 
-## Product Interpretation
+## Features
 
-The app is organized around Story Projects. A project is an open-ended personal story space: in the first MVP, you can add text notes and image uploads. Original inputs are always preserved. AI output is a derived layer that can be edited, regenerated, versioned, and traced back to source inputs.
+- Search recent public content from the past 3 days.
+- Support strict keyword combinations: `A+B`, `A+C`, and `B+D`.
+- Rotate searched keyword pairs and skip recently used pairs through local temporary state.
+- Translate titles, summaries, and article details with Gemini, Alibaba Qwen, or OpenAI.
+- Show original title, date, source, matched keywords, Chinese title, and Chinese summary.
+- Open original source links directly from result cards.
+- Save interesting results to a local favorites list.
+- Edit A/B/C/D keywords from the web UI and save them back to `search.md`.
 
-## MVP Features
+## Tech Stack
 
-- Create and edit Story Projects with theme, year range, optional overview, and open status.
-- Input Mode for text notes and image uploads.
-- Local file storage for uploaded media under `public/uploads`.
-- Mock AI processing for text cleanup and image descriptions.
-- Browse Mode with generated overview, story narrative, timeline, media gallery, source list, manual edit, regenerate, and version history.
-- SQLite schema and service boundaries ready for future provider-backed AI and cloud storage.
-
-## Architecture
-
-- Frontend: Next.js App Router, React, TypeScript.
-- UI: custom CSS, quiet personal archive style, responsive layout.
-- Backend: Next.js API routes.
-- Database: SQLite through Node's built-in `node:sqlite` API.
-- File storage: local storage adapter in `src/lib/storage/localStorage.ts`.
-- AI layer: `AiService` interface in `src/lib/ai/types.ts`, currently implemented by `mockAiService`.
-
-## Database Tables
-
-- `story_projects`: project metadata, user overview, AI overview, status, timestamps.
-- `story_inputs`: raw text or file URL, AI processed text, tags, note, processing status, latest inclusion flag.
-- `story_pages`: versioned generated or edited story pages with JSON and markdown content.
-- `story_timeline_items`: extracted or generated timeline entries with related input IDs.
-- `media_assets`: media files linked to inputs and projects.
-
-## Folder Structure
-
-```text
-src/app                 Next.js pages and API routes
-src/components          React UI components
-src/lib/ai              AI service interface and mock provider
-src/lib/db              SQLite client and schema
-src/lib/services        Project-level orchestration
-src/lib/storage         Local file storage adapter
-src/types               Shared TypeScript domain types
-scripts/init-db.mjs     Database initialization script
-data/                   Local SQLite database directory
-public/uploads          Local uploaded media
-```
+- Next.js App Router
+- React
+- TypeScript
+- Custom CSS
+- Local JSON files for temporary search state and favorites
 
 ## Setup
 
 ```bash
 npm install
-npm run db:init
+```
+
+Create `.env.local` from `.env.local.example`, then add your API keys:
+
+```bash
+GEMINI_API_KEY=your-gemini-api-key
+GEMINI_MODEL=gemini-2.5-flash
+
+DASHSCOPE_API_KEY=your-dashscope-api-key
+QWEN_MODEL=qwen-plus
+
+SEARCH_KEYWORD_FILE=search.md
+```
+
+Start the local app:
+
+```bash
 npm run dev
 ```
 
-Then open `http://localhost:3000`.
+Open:
+
+```text
+http://127.0.0.1:3000
+```
 
 On Windows PowerShell, if `npm` is blocked by execution policy, use:
 
 ```bash
 npm.cmd install
-npm.cmd run db:init
 npm.cmd run dev
 ```
 
-## Mock AI and Future Real AI Integration
+## Keyword File
 
-The MVP uses deterministic mock AI so it works without API keys. Replace `src/lib/ai/index.ts` with a real provider-backed implementation that satisfies the same `AiService` interface.
+The app reads keywords from `search.md` by default when `SEARCH_KEYWORD_FILE=search.md` is set.
 
-Real integration points:
+Editable sections:
 
-- `processTextInput(text)`
-- `describeImage(fileUrl)`
-- `generateProjectOverview(project, inputs)`
-- `generateStoryPage(project, inputs)`
+- `A`: AI companies, models, and AI application layer
+- `B`: advertising, marketing, media, platform, AdTech, and MarTech companies
+- `C`: advertising and marketing industry keywords
+- `D`: emerging technology directions
 
-The rest of the app should not need to know which model provider is used.
+Section `E` can be kept as a reference for Boolean search patterns.
 
-## Notes
+## Local Data
 
-This MVP is intentionally private-user only. It does not include accounts, sharing, collaboration, publishing, or social features.
+The following local files are intentionally ignored by Git:
 
-Audio recording, real transcription, video summary, and advanced AI regeneration are intentionally deferred until this first MVP is running well.
+- `.env.local`
+- `data/news-search-state.json`
+- `data/news-favorites.json`
+- `.next/`
+- `node_modules/`
