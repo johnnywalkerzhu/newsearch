@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# local environment and secrets
+.env
+.env*.local
+
+# local runtime data
+data/
+
+# generated uploads and old local static exports
+public/uploads/
+public/invite-list/
+
+# TypeScript / tool caches
+tsconfig.tsbuildinfo
+.eslintcache
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

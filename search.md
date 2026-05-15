@@ -1,0 +1,337 @@
+# News Monitoring Keyword Pool
+
+## A. AI Companies, Foundation Models, and AI Application Layer
+
+- OpenAI
+- Anthropic
+- Google DeepMind
+- Google AI
+- Microsoft AI
+- Meta AI
+- xAI
+- Mistral AI
+- Cohere
+- Perplexity
+- Inflection AI
+- AI21 Labs
+- Aleph Alpha
+- Stability AI
+- Runway
+- Midjourney
+- Character.AI
+- Hugging Face
+- Databricks
+- AWS AI
+- IBM Watsonx
+- Salesforce Einstein
+- GPT
+- GPT-4
+- GPT-4o
+- GPT-5
+- ChatGPT
+- Claude
+- Claude Opus
+- Claude Sonnet
+- Gemini
+- Gemini Pro
+- Gemini Ultra
+- Llama
+- Llama 3
+- Llama 4
+- Mistral
+- Mixtral
+- Command R
+- Grok
+- Grok AI
+- DeepSeek
+- DeepSeek-R1
+- Qwen
+- Qwen Max
+- ERNIE Bot
+- Wenxin Yiyan
+- Doubao
+- Kimi
+- GLM
+- Yi Model
+- Stable Diffusion
+- DALL-E
+- Imagen
+- Sora
+- Veo
+- Runway Gen
+- Kling AI
+- Pika
+- Suno
+- Udio
+- ElevenLabs
+- Whisper
+- Copilot
+- ChatGPT Search
+- Google AI Overviews
+- Google Search Generative Experience
+- Microsoft Copilot
+- Bing Copilot
+- You.com
+- Brave Search AI
+- Arc Search
+- Phind
+- Genspark
+- Andi Search
+- Neeva AI
+- Exa AI
+- Kagi AI
+- Consensus AI
+- Elicit
+- Scite AI
+- Google Workspace AI
+- Gemini for Workspace
+- Notion AI
+- Slack AI
+- Zoom AI Companion
+- Canva AI
+- Figma AI
+- Adobe Firefly
+- Adobe Express
+- Grammarly
+- Jasper
+- Writer
+- Copy.ai
+- Typeface
+- Anyword
+- Gamma
+- Tome
+- Beautiful.ai
+- Coda AI
+- Airtable AI
+- Asana AI
+- Monday AI
+- ClickUp AI
+- Miro AI
+- Loom AI
+- Descript
+- Canva
+- Figma
+- Adobe
+- Leonardo AI
+- Ideogram
+- Krea AI
+- Freepik AI
+- Luma AI
+- HeyGen
+- Synthesia
+- D-ID
+- Captions AI
+- OpusClip
+- Kaiber
+- InVideo AI
+- Veed AI
+- Recraft
+- Scenario
+- Magnific AI
+- GitHub Copilot
+- Cursor
+- JetBrains AI
+- Vercel AI
+- LangChain
+- LlamaIndex
+- AutoGPT
+- CrewAI
+- AutoGen
+- Agentic AI
+- Snowflake
+- Palantir
+- Scale AI
+- Dataiku
+- C3 AI
+- H2O.ai
+- DataRobot
+- Cerebras
+- GroqI
+
+## B. Advertising, Marketing, Media, Internet Platform, AdTech, MarTech, and Consulting Companies
+
+- WPP
+- Publicis
+- Omnicom
+- Interpublic
+- IPG
+- Dentsu
+- Havas
+- Stagwell
+- MDC Partners
+- S4 Capital
+- Accenture
+- Deloitte
+- IBM iX
+- PwC
+- EY Consulting
+- Ogilvy
+- VML
+- Wunderman Thompson
+- AKQA
+- Grey
+- GroupM
+- Mindshare
+- Wavemaker
+- EssenceMediacom
+- Leo Burnett
+- Saatchi & Saatchi
+- BBH
+- Digitas
+- Sapient
+- Razorfish
+- BBDO
+- DDB
+- TBWA
+- McCann
+- MullenLowe
+- FCB
+- Huge
+- R/GA
+- Droga5
+- Mother
+- Wieden+Kennedy
+- David
+- Anomaly
+- Disney
+- ESPN
+- Hulu
+- Netflix
+- Warner
+- Discovery Channel
+- HBO
+- Max
+- CNN
+- NBCUniversal
+- Comcast
+- Peacock
+- Paramount
+- CBS
+- MTV
+- Nickelodeon
+- Fox Corporation
+- Fox News
+- Roku
+- Spotify
+- Apple TV
+- Amazon Prime Video
+- YouTube
+- TikTok
+- Twitch
+- iHeartMedia
+- Condé Nast
+- The New York Times
+- Bloomberg Media
+- Financial Times
+- The Economist
+- Forbes
+- Hearst
+- Axel Springer
+
+## C. Advertising and Marketing Industry Keywords
+
+- advertising
+- marketing
+- retail
+- direct-to-consumer
+- B2B
+- B2C
+- omnichannel
+- customer
+- social
+- SEO
+- GEO
+- SEM
+- programmatic
+- OTT
+- DOOH
+- digital out-of-home
+- media
+- campaign
+- short-form video
+- targeting
+- retargeting
+- remarketing
+- lookalike
+- first-party data
+- third-party data
+- RTB
+- DSP
+- brand
+- A/B testing
+- message testing
+- storytelling
+- cultural relevance
+- social listening
+- CAC
+- lifetime value
+- LTV
+- ROAS
+- ROI
+- CPC
+- CPM
+- CPA
+- CTR
+
+## D. Emerging Technology Directions
+
+- generative AI
+- AIGC
+- prompt
+- LLM
+- AI agent
+- AI assistant
+- AI copilot
+- cookie
+- CDP
+- retail media network
+- commerce media
+- livestream commerce
+- social commerce
+- mixed reality
+- augmented reality
+- AR
+- VR
+- XR
+- digital twin
+- Web3
+- on-chain data
+- crypto advertising
+- token
+
+## E. Suggested Boolean Search Patterns
+
+- OpenAI" AND "advertising
+- Anthropic" AND "marketing
+- Google Gemini" AND "brand
+- Meta AI" AND "advertising
+- Perplexity" AND "publisher
+- Runway" AND "commercial
+- Kling AI" AND "advertising
+- Adobe Firefly" AND "brand
+- Canva AI" AND "marketing
+- Figma AI" AND "design workflow
+- WPP" AND "AI
+- Publicis Groupe" AND "AI
+- Omnicom" AND "AI
+- IPG" AND "media
+- Dentsu" AND "marketing technology
+- Havas" AND "creative AI
+- GroupM" AND "media investment
+- Accenture Song" AND "generative AI
+- The Trade Desk" AND "AI
+- Google Ads" AND "AI
+- Meta Ads" AND "automation
+- Amazon Ads" AND "retail media
+- Adobe Experience Cloud" AND "generative AI
+- Salesforce Marketing Cloud" AND "AI agent
+- Criteo" AND "commerce media
+- LiveRamp" AND "data clean room
+- Generative Engine Optimization" AND "brand visibility
+- GEO" AND "marketing
+- AI search optimization" AND "advertising
+- multimodal AI" AND "creative
+- agentic AI" AND "marketing automation
+- AI-generated ads" AND "brand safety
+- data clean room" AND "retail media
+- cookieless advertising" AND "identity resolution
